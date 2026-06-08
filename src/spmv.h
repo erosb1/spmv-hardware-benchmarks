@@ -1,5 +1,5 @@
-#ifndef SPARSE_OPS
-#define SPARSE_OPS
+#ifndef SPMV_H
+#define SPMV_H
 
 #include <vector>
 #include <cassert>
