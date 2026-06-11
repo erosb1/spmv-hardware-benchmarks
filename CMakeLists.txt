@@ -10,7 +10,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 find_package(Eigen3 REQUIRED)
 find_package(benchmark REQUIRED)
 
-add_executable(bench_runner src/main.cpp src/spmv.cpp)
+add_executable(bench_runner bench/main.cpp src/spmv.cpp)
 
 if(MSVC)
     # Windows
